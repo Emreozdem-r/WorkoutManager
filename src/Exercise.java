@@ -24,11 +24,10 @@ public class Exercise {
     public List<String> getImagePath() {
         List<String> paths = new ArrayList<>();
 
-        // 1. JSON'daki ismi temizle (Örn: "Air-Bike" -> "airbike")
         String cleanJsonName = name.toLowerCase().replaceAll("[^a-zA-Z0-9]", "");
 
         File rootDir = new File("exercises");
-        File[] allFolders = rootDir.listFiles(File::isDirectory); // Sadece klasörleri al
+        File[] allFolders = rootDir.listFiles(File::isDirectory); 
 
         if (allFolders != null) {
             for (File folder : allFolders) {
@@ -44,7 +43,7 @@ public class Exercise {
                             }
                         }
                     }
-                    break; // Eşleşmeyi bulduk, döngüden çıkabiliriz
+                    break;
                 }
             }
         }
