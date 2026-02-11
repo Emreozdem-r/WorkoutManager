@@ -44,13 +44,13 @@ public class ExerciseLibrary {
     public void printUniqueMuscles() {
         System.out.println("Available muscles in database:");
         exerciseLibrary.stream()
-                .flatMap(ex -> ex.primaryMuscles.stream()) // Tüm listeleri tek bir akışta birleştir
-                .distinct() // Tekrar edenleri sil
-                .sorted()   // Alfabetik sırala
+                .flatMap(ex -> ex.primaryMuscles.stream()) 
+                .distinct() 
+                .sorted()   
                 .forEach(System.out::println);
     }
     public List<String> getUniqueMuscles() {
-        // Console'a basmak yerine Collectors.toList() ile listeyi geri veriyoruz
+       
         return exerciseLibrary.stream()
                 .flatMap(ex -> ex.primaryMuscles.stream())
                 .distinct()
