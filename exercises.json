@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Bench Press",
+    "movementType": "PUSH",
+    "primaryMuscle": "CHEST",
+    "secondaryMuscles": ["FRONT_DELT", "TRICEPS"]
+  },
+  {
+    "name": "Lat Pulldown",
+    "movementType": "PULL",
+    "primaryMuscle": "BACK",
+    "secondaryMuscles": ["BICEPS"]
+  },
+  {
+    "name": "Squat",
+    "movementType": "LEGS",
+    "primaryMuscle": "LEGS",
+    "secondaryMuscles": ["QUADRICEPS", "CORE"]
+  }
+]
